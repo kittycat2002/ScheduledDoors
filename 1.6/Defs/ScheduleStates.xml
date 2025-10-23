@@ -1,0 +1,17 @@
+<Defs>
+    <ConfigurableScheduleComp.ConfigurableScheduleStateDef>
+        <defName>HoldOpen</defName>
+        <label>hold open</label>
+        <signalStart>HoldOpenOn</signalStart>
+        <signalEnd>HoldOpenOff</signalEnd>
+        <color>(0,0.722,0.937)</color>
+    </ConfigurableScheduleComp.ConfigurableScheduleStateDef>
+
+    <ConfigurableScheduleComp.ConfigurableScheduleStateDef>
+        <defName>Forbidden</defName>
+        <label>forbidden</label>
+        <signalStart>ForbiddenOn</signalStart>
+        <signalEnd>ForbiddenOff</signalEnd>
+        <color>(0.851,0.267,0.267)</color>
+    </ConfigurableScheduleComp.ConfigurableScheduleStateDef>
+</Defs>

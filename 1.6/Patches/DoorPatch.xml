@@ -1,0 +1,18 @@
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[@Name="DoorBase"]/comps</xpath>
+        <value>
+            <li Class="ScheduledDoors.CompProperties_ScheduledDoor" />
+            <li Class="ConfigurableScheduleComp.CompProperties_ConfigurableSchedule">
+                <groups>
+                    <li>
+                        <li>HoldOpen</li>
+                    </li>
+                    <li>
+                        <li>Forbidden</li>
+                    </li>
+                </groups>
+            </li>
+        </value>
+    </Operation>
+</Patch>
